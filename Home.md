@@ -36,11 +36,11 @@ The research question here would be which model performs better?
  
 # Experiments
  
-- Univariate
-   -- Logistic regression
-   -- K-nearest neighbor
-   -- Prediction based AD-LSTM
-   -- Encoder-Decoder based AD-LSTM
+- Univariate  
+-- Logistic regression  
+-- K-nearest neighbor  
+-- Prediction based AD-LSTM  
+-- Encoder-Decoder based AD-LSTM
  
 - Multivariate  
 -- Logistic regression  
